@@ -1,0 +1,300 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* INTRO SCREEN */
+#intro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #0d0d0d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* TEXT */
+#typing-text {
+  font-size: 24px;
+  color: #fff;
+  border-right: 2px solid #fff;
+  padding-right: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: blink 0.7s infinite;
+}
+
+/* KEDIP CURSOR */
+@keyframes blink {
+  0%, 50%, 100% { border-color: #fff; }
+  25%, 75% { border-color: transparent; }
+}
+
+/* BODY */
+body {
+  background: #0d0d0d;
+  color: #eaeaea;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 100px 20px 60px;
+  border-bottom: 1px solid #1f1f1f;
+}
+
+header h1 {
+  font-size: clamp(32px, 10vw, 80px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  word-break: break-word;
+  background: linear-gradient(90deg, #ffffff, #888);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  margin-top: 10px;
+  color: #aaa;
+  font-size: 18px;
+}
+
+/* NAV */
+nav {
+  position: sticky;
+  top: 0;
+  background: rgba(15,15,15,0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #1f1f1f;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+nav li {
+  margin: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #ccc;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+/* SECTION */
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 80px 20px;
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-left: 4px solid #555;
+  padding-left: 10px;
+}
+
+/* CARD / ARTICLE */
+article {
+  background: #141414;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  border-color: #444;
+}
+
+/* MUSIC WOW STYLE */
+.music-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* COVER */
+.cover-container {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: auto;
+}
+
+.cover-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 5px solid #222;
+  object-fit: cover;
+  animation: spin 8s linear infinite;
+  animation-play-state: paused;
+  z-index: 2;
+  position: relative;
+}
+
+/* BACKGROUND PARTICLES */
+#tsparticles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* MUSIC REACTIVE GLOW */
+.cover-container.reactive {
+  box-shadow: 0 0 40px rgba(255,255,255,0.3);
+  transition: 0.1s;
+}
+
+/* GLOW EFFECT */
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 240px;
+  height: 240px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.15), transparent);
+  filter: blur(20px);
+  z-index: 1;
+}
+
+/* ROTATE */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* TITLE */
+#title {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+/* TIME */
+#time {
+  color: #aaa;
+  margin: 10px 0;
+}
+
+/* PROGRESS BAR */
+.progress-container {
+  width: 80%;
+  height: 6px;
+  background: #222;
+  margin: 10px auto;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #fff, #888);
+  border-radius: 10px;
+}
+
+/* BUTTON */
+.controls button {
+  background: #111;
+  border: 1px solid #333;
+  color: #fff;
+  font-size: 18px;
+  padding: 12px 16px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  background: #333;
+  transform: scale(1.1);
+}
+
+
+/* MUSIC PLAYER */
+#music {
+  text-align: center;
+}
+
+#music img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 4px solid #222;
+}
+
+#music button {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#music button:hover {
+  background: #333;
+}
+
+/* CONTACT */
+#contact p {
+  margin: 5px 0;
+  color: #bbb;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  border-top: 1px solid #1f1f1f;
+  color: #777;
+  font-size: 14px;
+}
+
+/* SCROLL ANIMATION */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+section:nth-child(2) { animation-delay: 0.2s; }
+section:nth-child(3) { animation-delay: 0.4s; }
+section:nth-child(4) { animation-delay: 0.6s; }
+section:nth-child(5) { animation-delay: 0.8s; }
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

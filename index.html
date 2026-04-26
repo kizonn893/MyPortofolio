@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Portofolio UKIRATMAJA | KIERA-BOT</title>
+</head>
+<body>
+  
+  <div id="intro">
+    <h1 id="typing-text"></h1>
+  </div>
+  <div id="tsparticles"></div>
+
+  <!-- HEADER / HERO -->
+  <header>
+    <h1>PORTOFOLIO</h1>
+    <p>Developer | Creator | Gaming</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <ul>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>Tentang Saya</h2>
+    <p>
+      Halo, saya Ukiratmaja berasal dari bali. Saya baru belajar buat web html/css dan fokus juga membuat bot WhatsApp, automation tools,
+      dan berbagai project berbasis JavaScript.
+    </p>
+  </section>
+
+  <!-- PROJECT -->
+  <section id="project">
+    <h2>Project</h2>
+
+    <article>
+      <h3>Bot WhatsApp</h3>
+      <p>Bot berbasis Baileys dengan fitur lengkap seperti auto reply, downloader, dan API integration.</p>
+    </article>
+
+    <article>
+      <h3>Tools & API</h3>
+      <p>Menggunakan berbagai API untuk membuat tools seperti QR generator, AI, dan lainnya.</p>
+    </article>
+
+  </section>
+
+  <!-- MUSIC PLAYER STRUCTURE -->
+  <section id="music">
+    <h2>My Favorite Music</h2>
+  
+    <div class="music-container">
+  
+      <!-- Cover -->
+      <div class="cover-container">
+        <img src="https://i.ibb.co.com/KpQPxVFF/e94982731cf07735be98b9a966fe018c.jpg" id="cover">
+        <div class="glow"></div>
+      </div>
+  
+      <!-- Info -->
+      <h3 id="title">Loading...</h3>
+      <p id="time">0:00 / 0:00</p>
+  
+      <!-- Progress -->
+      <div class="progress-container" onclick="setProgress(event)">
+        <div class="progress" id="progress"></div>
+      </div>
+  
+      <!-- Controls -->
+      <div class="controls">
+        <button onclick="prev()">⏮</button>
+        <button onclick="playPause()" id="playBtn">▶</button>
+        <button onclick="next()">⏭</button>
+      </div>
+  
+      <audio id="audio"></audio>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Kontak</h2>
+    <p>Email: kizonn829@gmail.com</p>
+    <p>WhatsApp: 08 brp ya?</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Portofolio Ukiratmaja</p>
+  </footer>
+  
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+
+</body>
+</html>
